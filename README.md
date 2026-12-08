@@ -13,7 +13,7 @@ REST API for an e-commerce catalog: products, categories and users, with JWT aut
 ## Features
 
 - User registration and login with JWT tokens
-- Two roles: `USER` and `ADMIN`. Anyone can browse the catalog; only admins can change it
+- Two roles: `USER` and `ADMIN`. Anyone can browse the catalog, only admins can change it
 - Product filtering by price range, category, active status and text search
 - Database schema and demo catalog data managed with Flyway migrations
 - Global exception handling with a unified error response
@@ -68,7 +68,7 @@ Full interactive documentation is available in Swagger UI once the app is runnin
 ./mvnw test
 ```
 
-Service-layer tests use Mockito; controller tests use MockMvc.
+Service-layer tests use Mockito, controller tests use MockMvc.
 
 ## Project structure
 
